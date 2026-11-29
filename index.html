@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage Chain – Ton CV corrigé par l'IA et les lauréats ENCG</title>
+<meta name="description" content="Dépose ton CV : l'IA le corrige en quelques minutes, un lauréat ENCG le valide, puis il devient visible par les entreprises.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F5F1; --ink:#14213D; --muted:#45506A; --soft:#5B6478;
+    --accent:#0F5F57; --accent-soft:#DDEFEA; --mint:#9FD8CC; --line:#E4E1D8; --white:#fff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+  h1,h2,h3{font-family:"Space Grotesk",sans-serif;margin:0}
+  a{color:var(--accent)}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  .btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px}
+  .btn-primary{background:var(--accent);color:var(--white)}
+  .btn-primary:hover{background:#0B4741}
+  .btn-ghost{background:var(--white);color:var(--ink);border:1px solid #D6D3CA}
+  .btn-dark{background:var(--ink);color:var(--white);padding:11px 18px}
+
+  header{padding:18px 0}
+  header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+  .logo span.mark{width:36px;height:36px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
+  nav{display:flex;flex-wrap:wrap;gap:22px;align-items:center;font-size:15px}
+  nav a{color:var(--ink);text-decoration:none}
+
+  .hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:48px;padding-bottom:72px}
+  .hero-text{flex:1 1 460px;display:flex;flex-direction:column;gap:22px}
+  .pill{align-self:flex-start;background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+  .hero h1{font-size:clamp(36px,5vw,54px);line-height:1.05}
+  .hero p{margin:0;font-size:18px;color:var(--muted);max-width:520px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .card-demo{flex:1 1 380px;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 20px 40px rgba(20,33,61,.08);display:flex;flex-direction:column;gap:14px}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .avatar{width:44px;height:44px;border-radius:50%;background:#E9E6DD;display:grid;place-items:center;font-weight:700}
+  .tag{font-size:12px;background:#F1EFE8;padding:5px 10px;border-radius:8px}
+  .bar{height:10px;background:#ECEAE3;border-radius:6px}
+  .fix{background:#FFF4E5;border-radius:12px;padding:14px;font-size:14px;color:#4A3B26}
+  .fix b{display:block;font-size:12px;color:#8A4B08;margin-bottom:4px}
+  .score{font-family:"Space Grotesk",sans-serif;font-size:28px;font-weight:700;color:var(--accent)}
+
+  section{padding:72px 0}
+  section.white{background:var(--white)}
+  section h2{font-size:clamp(28px,3.5vw,36px);margin-bottom:32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .step{background:var(--bg);border-radius:16px;padding:24px}
+  .step .n{font-family:"Space Grotesk",sans-serif;font-size:32px;font-weight:700;color:var(--accent)}
+  .step h3{font-size:19px;margin:6px 0 8px}
+  .step p,.space p{margin:0;color:var(--muted);font-size:15px}
+  .space{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+  .space.dark{background:var(--ink);color:var(--white);border:none}
+  .space.dark p{color:#C9D0DE}
+  .space.dark a{color:var(--mint)}
+  .space h3{font-size:21px}
+  .space a{font-weight:600;font-size:15px}
+
+  .form-box{max-width:760px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:36px 28px}
+  .form-box h2{margin-bottom:8px}
+  .form-box .sub{color:var(--muted);margin:0 0 20px}
+  .legal{font-size:12px;color:var(--soft);margin-top:12px}
+
+  footer{padding:28px 0 40px;font-size:13px;color:var(--soft)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">
+      <span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6F5F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
+      Stage Chain
+    </a>
+    <nav>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#espaces">Espaces</a>
+      <a class="btn btn-dark" href="#deposer">Déposer mon CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <span class="pill">Projet étudiant ENCG · propulsé par l'IA</span>
+        <h1>Ton CV corrigé par l'IA, validé par les lauréats, vu par les recruteurs.</h1>
+        <p>Dépose ton CV : en quelques minutes, l'IA repère les fautes, propose de meilleures formulations et te donne un score. Un lauréat de l'ENCG le valide, puis il devient visible par les entreprises.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#deposer">Déposer mon CV</a>
+          <a class="btn btn-ghost" href="#espaces">Je suis une entreprise</a>
+        </div>
+      </div>
+
+      <div class="card-demo" aria-label="Exemple de CV corrigé">
+        <div class="row">
+          <div class="row" style="justify-content:flex-start">
+            <div class="avatar">SA</div>
+            <div><b>Salma A.</b><br><span style="font-size:13px;color:var(--soft)">Commerce international · S7</span></div>
+          </div>
+          <div style="text-align:right"><div class="score">82/100</div><span style="font-size:12px;color:var(--soft)">Score IA</span></div>
+        </div>
+        <div class="bar" style="width:72%"></div>
+        <div class="bar" style="width:92%"></div>
+        <div class="fix"><b>Correction IA</b><s>Responsable de la gestion des stock</s> → « Gestion des stocks : réduction des ruptures de 15 % »</div>
+        <div class="bar" style="width:60%"></div>
+        <div class="row" style="justify-content:flex-start;flex-wrap:wrap;gap:8px">
+          <span class="tag">Export</span><span class="tag">Logistique</span><span class="tag">Casablanca</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="comment" class="white">
+    <div class="wrap">
+      <h2>Comment ça marche</h2>
+      <div class="grid">
+        <div class="step"><div class="n">1</div><h3>Tu déposes ton CV</h3><p>En PDF, via le formulaire ci-dessous. Ça prend une minute.</p></div>
+        <div class="step"><div class="n">2</div><h3>L'IA le corrige</h3><p>Fautes, formulations, score sur 100 et compétences détectées : tu reçois tout par e-mail en quelques minutes.</p></div>
+        <div class="step"><div class="n">3</div><h3>Un lauréat valide</h3><p>Un ancien de l'ENCG relit et valide ton CV.</p></div>
+        <div class="step"><div class="n">4</div><h3>Les entreprises te trouvent</h3><p>Ton CV validé rejoint la CVthèque consultée par les recruteurs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="espaces">
+    <div class="wrap">
+      <h2>Trois espaces, un seul objectif</h2>
+      <div class="grid">
+        <div class="space"><h3>Étudiants</h3><p>Correction IA instantanée, validation humaine, visibilité auprès des recruteurs. Gratuit.</p><a href="#deposer">Déposer mon CV →</a></div>
+        <div class="space"><h3>Lauréats</h3><p>Validez les CV de votre filière en quelques minutes : l'IA a déjà fait le gros du travail.</p><a href="mailto:[TON-EMAIL]?subject=Devenir%20lauréat%20correcteur">Devenir correcteur →</a></div>
+        <div class="space dark"><h3>Entreprises</h3><p>Une CVthèque de profils ENCG déjà corrigés et validés, avec les compétences de chaque candidat.</p><a href="mailto:[TON-EMAIL]?subject=Accès%20CVthèque">Demander l'accès →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="deposer" class="white">
+    <div class="wrap">
+      <div class="form-box">
+        <h2>Dépose ton CV</h2>
+        <p class="sub">Tu recevras ta correction par e-mail en quelques minutes.</p>
+
+        <!-- Remplace yXYpqW par l'identifiant de ton formulaire Tally -->
+        <iframe data-tally-src="https://tally.so/embed/yXYpqW?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="520" frameborder="0" marginheight="0" marginwidth="0" title="Dépose ton CV"></iframe>
+
+        <p class="legal">En déposant ton CV, tu acceptes qu'il soit analysé par une IA et, après validation, consulté par des entreprises partenaires (loi 09-08). Tu peux demander sa suppression à tout moment.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Stage Chain · Projet ENCG</span>
+    <span>Contact : [TON-EMAIL]</span>
+  </div>
+</footer>
+
+<script async src="https://tally.so/widgets/embed.js"></script>
+</body>
+</html>
